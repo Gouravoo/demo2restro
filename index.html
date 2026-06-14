@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raj Rasoi Restaurant | Fast Food Near You | Order Online</title>
+  <meta name="description" content="Order delicious fast food online. Enjoy all you can eat, vegan options, kids' menu, and more." />
+  <meta property="og:title" content="Raj Rasoi Restaurant — Fast Food Restaurant" />
+  <meta property="og:description" content="Order delicious fast food online. Enjoy all you can eat, vegan options, kids' menu, and more." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0B3D2E" />
+  <link rel="icon" type="image/png" href="https://fonts.gstatic.com/s/e/notoemoji/latest/1f37d_fe0f/512.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a class="nav-logo" href="#">RAJ <span>RASOI</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#popular">Popular</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#why">Why Us</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cart-btn" onclick="openCart()">🛒 Cart <span class="cart-count" style="display:none">0</span></button>
+    <div class="hamburger" id="hamburgerBtn">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SLIDER -->
+<section class="hero" id="hero">
+  <!-- Slider Background -->
+  <div class="hero-slider">
+    <div class="hero-slide active" style="background-image: url('/images/raj-rasoi.png')"></div>
+    <div class="hero-slide" style="background-image: url('/images/raj-rasoi.png')"></div>
+  </div>
+  <!-- Dark overlay with premium gradient -->
+  <div class="hero-overlay"></div>
+  <!-- Animated particles / bokeh -->
+  <div class="hero-particles" id="heroParticles"></div>
+  <!-- Content -->
+  <div class="hero-content-wrapper">
+    <div class="hero-content">
+      <h1 class="hero-title">Where Every Bite Tells <span>a Story</span></h1>
+      <p class="hero-subtitle">Authentic Flavours · Crafted with Passion</p>
+      <div class="hero-btns">
+        <a class="hero-btn-menu" href="#menu">🍽️ Explore Menu</a>
+        <a class="hero-btn-order" href="#menu">📲 Order Now</a>
+      </div>
+    </div>
+  </div>
+  <!-- Slider indicators -->
+  <div class="hero-indicators">
+    <span class="indicator active" data-slide="0"></span>
+    <span class="indicator" data-slide="1"></span>
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>About Raj Rasoi</h2>
+      <p>Where tradition meets taste — a dining experience like no other</p>
+      <div class="line"></div>
+    </div>
+    <div class="about-grid fade-in">
+      <div class="about-img">
+        <img alt="Veepali Restaurant Interior" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" />
+      </div>
+      <div class="about-text">
+        <h3>A Legacy of <span style="color:var(--gold)">Taste &amp; Tradition</span></h3>
+        <p>Welcome to Raj Rasoi Restaurant — your go-to destination for the best Fast Food dining. We bring together the finest spices, freshest ingredients, and time-honored recipes to deliver unforgettable flavours.</p>
+        <p>We offer diverse food options including "All you can eat", Vegan options, and a dedicated Kids' menu. Every dish is crafted with love and passion by our expert chefs.</p>
+        <div class="about-features">
+          <div class="about-feat"><div class="num">200+</div><div class="label">Menu Items</div></div>
+          <div class="about-feat"><div class="num">557+</div><div class="label">Reviews</div></div>
+          <div class="about-feat"><div class="num">4.0⭐</div><div class="label">Rating</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- POPULAR DISHES -->
+<section class="section section-dark" id="popular">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Most Popular Dishes</h2>
+      <p>Our customers' all-time favorites — tried, tested, and loved</p>
+      <div class="line"></div>
+    </div>
+    <div class="popular-grid fade-in">
+      <div class="popular-card">
+        <img alt="Chicken Biryani" src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500" />
+        <span class="badge-special">🔥 Bestseller</span>
+        <div class="popular-card-body">
+          <h4>Chicken Biryani</h4>
+          <div class="price">₹259</div>
+          <button class="add-btn" onclick="addToCart('Chicken Biryani')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Paneer Butter Masala" src="https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500" />
+        <span class="badge-special">⭐ Chef's Pick</span>
+        <div class="popular-card-body">
+          <h4>Paneer Butter Masala</h4>
+          <div class="price">₹275</div>
+          <button class="add-btn" onclick="addToCart('Paneer Butter Masala')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Chicken Tikka" src="https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500" />
+        <div class="popular-card-body">
+          <h4>Chicken Tikka</h4>
+          <div class="price">₹299</div>
+          <button class="add-btn" onclick="addToCart('Chicken Tikka')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Mutton Curry" src="https://images.unsplash.com/photo-1545247181-516773cae754?w=500" />
+        <div class="popular-card-body">
+          <h4>Mutton Curry 4 pcs</h4>
+          <div class="price">₹345</div>
+          <button class="add-btn" onclick="addToCart('Mutton Curry 4 pcs')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Veg Chowmein" src="https://images.unsplash.com/photo-1585032226651-759b368d7246?w=500" />
+        <div class="popular-card-body">
+          <h4>Veg Chowmein</h4>
+          <div class="price">₹149</div>
+          <button class="add-btn" onclick="addToCart('Veg Chowmein')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Momos" src="https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=500" />
+        <span class="badge-special">❤️ Fan Favorite</span>
+        <div class="popular-card-body">
+          <h4>Veg Momos</h4>
+          <div class="price">₹99</div>
+          <button class="add-btn" onclick="addToCart('Veg Momos')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Cold Coffee" src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=500" />
+        <div class="popular-card-body">
+          <h4>Cold Coffee</h4>
+          <div class="price">₹125</div>
+          <button class="add-btn" onclick="addToCart('Cold Coffee')">+ Add to Cart</button>
+        </div>
+      </div>
+      <div class="popular-card">
+        <img alt="Special Thali" src="https://images.unsplash.com/photo-1596797038530-2c107229654b?w=500" />
+        <span class="badge-special">👑 Premium</span>
+        <div class="popular-card-body">
+          <h4>Special Thali</h4>
+          <div class="price">₹199</div>
+          <button class="add-btn" onclick="addToCart('Special Thali')">+ Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL MENU -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Our Complete Menu</h2>
+      <p>Explore 200+ dishes across 18 categories — there's something for everyone!</p>
+      <div class="line"></div>
+    </div>
+    <div class="menu-controls fade-in">
+      <input class="menu-search" id="menuSearch" placeholder="🔍 Search for dishes..." type="text" />
+    </div>
+    <div class="cat-filters fade-in" id="catFilters"></div>
+    <div class="menu-grid fade-in" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section section-dark" id="why">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Why Choose Raj Rasoi?</h2>
+      <p>We don't just serve food — we create experiences</p>
+      <div class="line"></div>
+    </div>
+    <div class="why-grid fade-in">
+      <div class="why-card">
+        <div class="icon">👨‍🍳</div>
+        <h4>Expert Chefs</h4>
+        <p>Experienced chefs crafting every dish with authentic spices and fresh ingredients</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">⚡</div>
+        <h4>Quick Service</h4>
+        <p>Fast preparation and delivery so you never have to wait too long for great food</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">🌿</div>
+        <h4>Fresh Ingredients</h4>
+        <p>We source the freshest vegetables, meats, and spices daily from trusted suppliers</p>
+      </div>
+      <div class="why-card">
+        <div class="icon">💬</div>
+        <h4>Easy WhatsApp Order</h4>
+        <p>No app downloads needed — just select items and order directly via WhatsApp</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Food Gallery</h2>
+      <p>A feast for the eyes before the taste buds</p>
+      <div class="line"></div>
+    </div>
+    <div class="gallery-grid fade-in">
+      <div class="gallery-item"><img alt="Indian Food Spread" src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=500" /></div>
+      <div class="gallery-item"><img alt="Tandoori Dishes" src="https://images.unsplash.com/photo-1628294895950-9805252327bc?w=500" /></div>
+      <div class="gallery-item"><img alt="Biryani Close-Up" src="https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=500" /></div>
+      <div class="gallery-item"><img alt="Indian Snacks" src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500" /></div>
+      <div class="gallery-item"><img alt="Paneer Dish" src="https://images.unsplash.com/photo-1631515243349-e0cb75fb8d3a?w=500" /></div>
+      <div class="gallery-item"><img alt="Indian Curry" src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=500" /></div>
+      <div class="gallery-item"><img alt="Indian Desserts" src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40?w=500" /></div>
+      <div class="gallery-item"><img alt="Grilled Chicken" src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500" /></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews" style="background:var(--cream-dark)">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>What Our Customers Say</h2>
+      <p>Real reviews from our food-loving customers</p>
+      <div class="line"></div>
+    </div>
+    <div class="reviews-grid fade-in">
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p>"The Chicken Biryani here is absolutely phenomenal! Perfectly cooked rice with tender, flavorful chicken. Best biryani in town, hands down."</p>
+        <div class="review-author">— Rahul Sharma</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p>"Love the WhatsApp ordering system — so convenient! The Paneer Butter Masala and Garlic Naan combo is heavenly. Will order again!"</p>
+        <div class="review-author">— Priya Patel</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+        <p>"Great ambiance, quick service, and incredibly tasty food. The momos and cold coffee are must-tries. Highly recommended for families!"</p>
+        <div class="review-author">— Amit Verma</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Find Us &amp; Get in Touch</h2>
+      <p>Visit us or order directly — we're always happy to serve you</p>
+      <div class="line"></div>
+    </div>
+    <div class="contact-grid fade-in">
+      <div class="contact-info">
+        <div class="contact-item">
+          <div class="contact-icon">📍</div>
+          <div><h4>Our Address</h4><p>Raj Rasoi Restaurant,<br/>Deoghar Road, Near Govt Bus Stand,<br/>Chatmadih, Tarapur, Bihar 813221</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📞</div>
+          <div><h4>Call Us</h4><p><a href="tel:07766009907">077660 09907</a></p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">💬</div>
+          <div><h4>WhatsApp Order</h4><p><a href="https://wa.me/917766009907" target="_blank">Chat with us on WhatsApp</a></p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div><h4>Opening Hours</h4><p>Mon – Sun: Open<br/>Closes at 10 PM</p></div>
+        </div>
+      </div>
+      <div class="contact-map">
+        <iframe allowfullscreen loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d57517.84!2d86.4727!3d25.3742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f077ca1c9a9d37%3A0xf92b962f6f47fe3c!2sMunger%2C+Bihar!5e0!3m2!1sen!2sin!4v1716140000001"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4 style="font-family:'Playfair Display',serif;font-size:1.5rem">RAJ <span style="color:#fff">RASOI</span></h4>
+        <p style="margin-top:12px">Your favourite Fast Food restaurant. Authentic flavours, fresh ingredients, and a warm dining experience — every single day.</p>
+        <div class="social-icons">
+          <a aria-label="Facebook" href="#">📘</a>
+          <a aria-label="Instagram" href="#">📸</a>
+          <a aria-label="YouTube" href="#">▶️</a>
+          <a aria-label="Twitter" href="#">🐦</a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <div class="footer-links">
+          <a href="#about">About Us</a>
+          <a href="#menu">Full Menu</a>
+          <a href="#popular">Popular Dishes</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <div>
+        <h4>Categories</h4>
+        <div class="footer-links">
+          <a href="#menu">Starters</a>
+          <a href="#menu">Biryani</a>
+          <a href="#menu">Tandoor</a>
+          <a href="#menu">Main Course</a>
+          <a href="#menu">Momos &amp; Rolls</a>
+        </div>
+      </div>
+      <div>
+        <h4>Contact Info</h4>
+        <div class="footer-links">
+          <p>📍 Deoghar Rd, Tarapur 813221</p>
+          <p>📞 <a href="tel:07766009907">077660 09907</a></p>
+          <p>🕐 Open • Closes at 10 PM</p>
+          <a class="btn-primary" href="https://wa.me/917766009907" style="margin-top:12px;display:inline-flex;font-size:0.85rem;padding:10px 20px" target="_blank">💬 Order Now</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Raj Rasoi Restaurant. All Rights Reserved. Made with ❤️ for food lovers.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- CART OVERLAY & SIDEBAR -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3>🛒 Your Cart</h3>
+    <button class="cart-close" id="cartCloseBtn">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>Total:</span>
+      <span id="cartTotal">₹0</span>
+    </div>
+    <div class="order-form">
+      <input id="custName" placeholder="Your Name *" required type="text" />
+      <input id="custMobile" placeholder="Mobile Number *" required type="tel" />
+      <select id="orderType">
+        <option value="Pickup">🏪 Pickup</option>
+        <option value="Delivery">🚗 Delivery</option>
+      </select>
+      <div id="addressField" style="display:none">
+        <input id="custAddress" placeholder="Delivery Address *" type="text" />
+      </div>
+      <textarea id="custInstructions" placeholder="Special Instructions (optional)"></textarea>
+    </div>
+    <button class="whatsapp-order-btn" id="whatsappOrderBtn">💬 Order on WhatsApp</button>
+  </div>
+</div>
+
+<!-- FLOATING WHATSAPP -->
+<a aria-label="Chat on WhatsApp" class="float-whatsapp" href="https://wa.me/917766009907" target="_blank">
+  <svg fill="#fff" height="32" viewBox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<!-- MOBILE CART BAR -->
+<div class="mobile-cart-bar" id="mobileCartBar" style="display:none">
+  <span class="mb-count">0 items</span>
+  <span class="mb-total">₹0</span>
+  <span>View Cart →</span>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
