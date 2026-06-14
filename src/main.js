@@ -398,7 +398,7 @@ function placeOrder() {
   if (instructions) msg += `\n*Special Instructions:* ${instructions}\n`;
   msg += `\nPlease confirm my order. 🙏`;
 
-  const url = `https://wa.me/917482079243?text=${encodeURIComponent(msg)}`;
+  const url = `https://wa.me/916200382581?text=${encodeURIComponent(msg)}`;
   window.open(url, '_blank');
 }
 
